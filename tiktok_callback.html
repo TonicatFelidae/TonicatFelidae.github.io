@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ETMarketingSystem — TikTok OAuth Redirect</title>
+</head>
+<body style="font-family:sans-serif;background:#111;color:#eee;padding:40px;text-align:center;">
+  <h2>Completing TikTok Authorization...</h2>
+  <p>Redirecting back to your local ETMarketingSystem Web UI (<code>http://localhost:3456</code>).</p>
+  <script>
+    window.location.replace('http://localhost:3456/api/oauth/tiktok/callback' + window.location.search);
+  </script>
+</body>
+</html>
